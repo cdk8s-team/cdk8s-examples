@@ -906,15 +906,15 @@
   integrity sha512-SQqvFMt4V78fdjcDdYX6HbiVSOR4QK3ZgwCa2KOsopAgPIHy1rU5UDUmzLl02r5oyyaYcYHR1hpwDRk/yUe+Mw==
 
 "@sigstore/sign@^5.1.0":
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/@sigstore/sign/-/sign-5.1.0.tgz#e253b4abf153ae8ac4ad5dc59a2ae87de463d959"
-  integrity sha512-obt7Ukh6juytRSKFsUM0keWK/eRbasdkIh7s1ZszFFvCW1eNNeVe14EvQDsmCgfHrV41gN/y2qbAz2IiwUiFjw==
+  version "5.1.1"
+  resolved "https://registry.yarnpkg.com/@sigstore/sign/-/sign-5.1.1.tgz#eaddbaf7d807d0a9df61a0439b38bb14aa1b4164"
+  integrity sha512-tgD4c5DwUf7fuqyT7lCdn0Hf+GNfspBQgYvVc4kOyuPhMWvwpq1b3ttqkE0zj1lOnJFHxrbG3b61O87RAJD6gw==
   dependencies:
     "@gar/promise-retry" "^1.0.2"
     "@sigstore/bundle" "^5.0.1"
     "@sigstore/core" "^4.0.0"
     "@sigstore/protobuf-specs" "^0.5.2"
-    make-fetch-happen "^16.0.1"
+    make-fetch-happen "^16.0.2"
     proc-log "^7.0.0"
 
 "@sigstore/tuf@^5.0.1":
@@ -2872,9 +2872,9 @@ json-stringify-nice@^1.1.4:
   integrity sha512-5Z5RFW63yxReJ7vANgW6eZFGWaQvnPE3WNmZoOJrSkGju2etKA2L5rrOa1sm877TVTFt57A80BH1bArcmlLfPw==
 
 json-with-bigint@^3.5.12:
-  version "3.5.12"
-  resolved "https://registry.yarnpkg.com/json-with-bigint/-/json-with-bigint-3.5.12.tgz#9f6bf722a9847ed72fa9b217b2b66181227c454c"
-  integrity sha512-uwbF/wSSuOgC7qqlq27Xp5B6a2MHVug3t0idZdTqu0JnlFvgJuH7ju+KAk/J06C7GfhoYy2gnb9wz2INqcne7w==
+  version "3.5.13"
+  resolved "https://registry.yarnpkg.com/json-with-bigint/-/json-with-bigint-3.5.13.tgz#2cdbc85f2a78e7a7ea4a87f184352f97ef69ce8f"
+  integrity sha512-kNq8c0VHwiWTX8JjrEWtav+XbzVp4Du/Oiv5gYoz43fU9f42FNi8JXpNnqC+FHfu54VSxsfrJ+1ObKcQ2r5DGQ==
 
 json2jsii@^0.3.387:
   version "0.3.387"
@@ -3129,7 +3129,7 @@ make-fetch-happen@16.0.1:
     proc-log "^7.0.0"
     ssri "^14.0.0"
 
-make-fetch-happen@^16.0.0, make-fetch-happen@^16.0.1, make-fetch-happen@^16.0.2:
+make-fetch-happen@^16.0.0, make-fetch-happen@^16.0.2:
   version "16.0.2"
   resolved "https://registry.yarnpkg.com/make-fetch-happen/-/make-fetch-happen-16.0.2.tgz#5799c4fcd9bbffa53bae4ece0c6b1d408c0b6251"
   integrity sha512-IUlTXyoHTIWxcy4ZoQEyWzPwyE5GX9At5NcJTWzlW+5JXhvWDjDOj0F0qYIgoREKRR8csah8wNpxRuDeiGlEGQ==
