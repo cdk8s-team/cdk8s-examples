@@ -905,10 +905,10 @@
   resolved "https://registry.yarnpkg.com/@sigstore/protobuf-specs/-/protobuf-specs-0.5.2.tgz#9a0dee7627137d817dfd188b5cbc1f6f100105a3"
   integrity sha512-SQqvFMt4V78fdjcDdYX6HbiVSOR4QK3ZgwCa2KOsopAgPIHy1rU5UDUmzLl02r5oyyaYcYHR1hpwDRk/yUe+Mw==
 
-"@sigstore/sign@^5.1.0":
-  version "5.1.1"
-  resolved "https://registry.yarnpkg.com/@sigstore/sign/-/sign-5.1.1.tgz#eaddbaf7d807d0a9df61a0439b38bb14aa1b4164"
-  integrity sha512-tgD4c5DwUf7fuqyT7lCdn0Hf+GNfspBQgYvVc4kOyuPhMWvwpq1b3ttqkE0zj1lOnJFHxrbG3b61O87RAJD6gw==
+"@sigstore/sign@^5.1.2":
+  version "5.1.2"
+  resolved "https://registry.yarnpkg.com/@sigstore/sign/-/sign-5.1.2.tgz#b0b8780f65126638feccc3d3939c225bb84f7897"
+  integrity sha512-K3LcaG7jdk7JqP7Fd5LHnT/C1Q6irXLVLRA+IaifPrkol+t5U5vtlHV9zkTLebgbV3KEYwQG3dCp9e7dbMAfbg==
   dependencies:
     "@gar/promise-retry" "^1.0.2"
     "@sigstore/bundle" "^5.0.1"
@@ -925,10 +925,10 @@
     "@sigstore/protobuf-specs" "^0.5.2"
     tuf-js "^6.0.3"
 
-"@sigstore/verify@^4.1.3":
-  version "4.1.4"
-  resolved "https://registry.yarnpkg.com/@sigstore/verify/-/verify-4.1.4.tgz#93677835ef0650d47540c558d2b4b794cab730eb"
-  integrity sha512-5QPG+E4Lakpqy2IBNTiz7Bf/rVtu8J/z6B6p6QGzjTVnDTwHECAAz/9s9p8DweX4iZ6tvNG3EeQETJZZco4M1A==
+"@sigstore/verify@^4.1.5":
+  version "4.1.5"
+  resolved "https://registry.yarnpkg.com/@sigstore/verify/-/verify-4.1.5.tgz#e4b9c6aeda4e466451f9d1517b63a48440a6e5d3"
+  integrity sha512-GssxV7495zrTbCud6fGqrhODBndKNpN/pgDzzvJYkPmoBQSpHGID1G3kcqNnXkstV8jlvrU9aPIZ/Ht/6YSM9A==
   dependencies:
     "@sigstore/bundle" "^5.0.1"
     "@sigstore/core" "^4.0.2"
@@ -3101,9 +3101,9 @@ lower-case@^2.0.2:
     tslib "^2.0.3"
 
 lru-cache@^11.0.0, lru-cache@^11.1.0, lru-cache@^11.2.1:
-  version "11.5.4"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.5.4.tgz#6073dda1feb2a438e568f791fd13fffa223be76f"
-  integrity sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==
+  version "11.6.0"
+  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.0.tgz#605d91f94adddbaf19a17d61d2c73bb542e84b71"
+  integrity sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==
 
 lru-cache@^6.0.0:
   version "6.0.0"
@@ -4162,16 +4162,16 @@ signal-exit@4.1.0, signal-exit@^4.0.1, signal-exit@^4.1.0:
   integrity sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==
 
 sigstore@^5.0.0:
-  version "5.0.1"
-  resolved "https://registry.yarnpkg.com/sigstore/-/sigstore-5.0.1.tgz#2ea812e5631da6fbb745ff01e18a539837aaff20"
-  integrity sha512-LNdyRQ9ex5Nola93z1Xfm9WewHiy1v3XDH8SVizrWzPcGTuHpi3C5U6EQuCNH7Oo7G3j+16cnNf9Vd3VZxpafA==
+  version "5.0.2"
+  resolved "https://registry.yarnpkg.com/sigstore/-/sigstore-5.0.2.tgz#5a08bbe30fc2fbfa1e11f041adf360d4a326c2e5"
+  integrity sha512-Q3cCANTpChbGf0PeBuQpwGE/jyko+Z0GWOj0Mr+u04lfTFbBVwukKgUDhd+mchuGLvIUg+yMokgFaBnj71V6rg==
   dependencies:
     "@sigstore/bundle" "^5.0.1"
     "@sigstore/core" "^4.0.0"
     "@sigstore/protobuf-specs" "^0.5.2"
-    "@sigstore/sign" "^5.1.0"
+    "@sigstore/sign" "^5.1.2"
     "@sigstore/tuf" "^5.0.1"
-    "@sigstore/verify" "^4.1.3"
+    "@sigstore/verify" "^4.1.5"
 
 simple-swizzle@^0.2.2:
   version "0.2.2"
@@ -4448,9 +4448,9 @@ tar@^7.4.3:
     yallist "^5.0.0"
 
 tar@^8.0.2:
-  version "8.1.5"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.5.tgz#3b5e67e1ba9648713ae391c03377936798958fee"
-  integrity sha512-59kJNNa8gqGzB/R+qFijxZx6HY0ItDoEutkEG9BY00b4vbJ9F3QdP4jLg9LkP6sG0fPSBL9wVSCrEhFRHEbjaA==
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.7.tgz#789859bb91ca240c6630f716afe5c1d145d63444"
+  integrity sha512-3UV/00hTZUoslA2syKZQlFlQwxNwy40Qcy3YCKBV3dOCkhbseSsF3GtTRXoFAoJXFtfm7QrBM0nkfj0CQED+AQ==
 
 terminal-link@^2.1.1:
   version "2.1.1"
