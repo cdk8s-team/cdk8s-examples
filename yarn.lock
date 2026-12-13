@@ -2885,9 +2885,9 @@ json-stringify-nice@^1.1.4:
   integrity sha512-5Z5RFW63yxReJ7vANgW6eZFGWaQvnPE3WNmZoOJrSkGju2etKA2L5rrOa1sm877TVTFt57A80BH1bArcmlLfPw==
 
 json-with-bigint@^3.5.12:
-  version "3.5.13"
-  resolved "https://registry.yarnpkg.com/json-with-bigint/-/json-with-bigint-3.5.13.tgz#2cdbc85f2a78e7a7ea4a87f184352f97ef69ce8f"
-  integrity sha512-kNq8c0VHwiWTX8JjrEWtav+XbzVp4Du/Oiv5gYoz43fU9f42FNi8JXpNnqC+FHfu54VSxsfrJ+1ObKcQ2r5DGQ==
+  version "3.5.14"
+  resolved "https://registry.yarnpkg.com/json-with-bigint/-/json-with-bigint-3.5.14.tgz#2d5adc6f82e5f2f6d61c280256859a24748e7e73"
+  integrity sha512-YHTBLquz1HDrXAtwArbu3f7WYHrjFfvOzGUppIyOEBIK1hwku+GrCIqHMY42KYZhaJefCPvmSSRLG13/544V/w==
 
 json2jsii@^0.3.387:
   version "0.3.387"
@@ -3216,9 +3216,9 @@ minimatch@^10.0.3, minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.2, minimatch@^11.0.8, minimatch@^11.0.9:
-  version "11.0.12"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.12.tgz#39457022d518aa122861b4506288d7b26ea63eaa"
-  integrity sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==
+  version "11.0.13"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.13.tgz#71d15b63ab3c587fff66f3bbdd4cd23a7b80479d"
+  integrity sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
@@ -4448,9 +4448,9 @@ tar@^7.4.3:
     yallist "^5.0.0"
 
 tar@^8.0.2:
-  version "8.1.7"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.7.tgz#789859bb91ca240c6630f716afe5c1d145d63444"
-  integrity sha512-3UV/00hTZUoslA2syKZQlFlQwxNwy40Qcy3YCKBV3dOCkhbseSsF3GtTRXoFAoJXFtfm7QrBM0nkfj0CQED+AQ==
+  version "8.1.8"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-8.1.8.tgz#8961e6a88a6def39bf9af3ab556028c979257461"
+  integrity sha512-VXHSeNtzzt82VTI7WeGKcCtH1KiYYYcGk6aghfJpVlIlqxzM6TV9oI7cgJede3gEOkUMDHXBQZ8vnvr7ztvSLw==
 
 terminal-link@^2.1.1:
   version "2.1.1"
