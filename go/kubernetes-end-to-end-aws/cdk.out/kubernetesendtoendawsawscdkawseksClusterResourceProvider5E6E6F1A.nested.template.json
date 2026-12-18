@@ -828,7 +828,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/zWNwW6DMBBEvyV345SkSntNkHpqI0SkXq2NvaANxkZe0wQh/r0yCaeZt5qd2cmPT/m2gTtn2rSZpauczsgRzSWCboWF7mpAWRgxKOcNqj74x6igQRfl2RssEx8TfqeQgDurifcKmDGyPCYRvJenQbcYT8D4KpVTUbvl5xcDk3fia3A6JlPUbvWzIOjkVHmL6bxo6S3pMeHTzbNYZi4RGnKNqJD9EDQKPXD0nQovZlkG/0cGw1K1poraFd4ZWqd/oO/JNbNofC53B5nnW0tueGyhM4f3zY2JsjC4SB3K6qn/2PXJUEcBAAA="
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/zWNwW6DMBBEvyV34zSkSntNkHpqI0SkXq2NvaANxkZe0wQh/r0yCaeZt5qdyeXHp3zbwJ0zbdrM0lVOZ+SI5hJBt8JCdzWgLIwYlPMGVR/8Y1TQoIvy7A2WiY8Jv1NIwJ3VxHsFzBhZHpMI3svToFuMJ2B8lcqpqN3y84uByTvxNTgdkylqt/pZEHRyqrzFdF609Jb0mPDp5lksM5cIDblGVMh+CBqFHjj6ToUXsyyD/yODYalaU0XtCu8MrdM/0Pfkmlk0fifzg9zlW0tueGyhM4f3zY2JsjC4SB3K6qn/ggZPPUcBAAA="
    },
    "Metadata": {
     "aws:cdk:path": "kubernetes-end-to-end-aws/@aws-cdk--aws-eks.ClusterResourceProvider/CDKMetadata/Default"
