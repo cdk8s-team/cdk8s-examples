@@ -41,10 +41,10 @@
   resolved "https://registry.yarnpkg.com/@balena/dockerignore/-/dockerignore-1.0.2.tgz#9ffe4726915251e8eb69f44ef3547e0da2c03e0d"
   integrity sha512-wMue2Sy4GAVTk6Ic4tJVcnfdau+gx2EnG7S+uAEe+TWJFqE4YoWN4/H8MSLj4eYJKxGg26lZwboEniNiNwZQ6Q==
 
-"@cdk8s/projen-common@^0.1.68":
-  version "0.1.68"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.68.tgz#ec1d4c07f32637e3322d1930dfb451c85f0cb036"
-  integrity sha512-ZX2CUSSm8UW+G4qqPzpMOcbrBVcTalZAn6hYXT7LBqDjg1exuB1fQODXQ+La99mpkmdLmh1uiJHDg09SruWlug==
+"@cdk8s/projen-common@^0.1.69":
+  version "0.1.69"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.69.tgz#d1617a66a86c1550c56af6f7a54d3230e37f07ae"
+  integrity sha512-ApCukqcc0wA8bjGaOX/yq1FBqgxDJPAl8uhCjFJLHa6/FEDoO0+B98Kj0YvR1E1bCjrWbqVlHmBzlpV/1RmVlA==
   dependencies:
     codemaker "^1.144.0"
     deepmerge "^4.3.1"
@@ -2096,7 +2096,7 @@ fast-json-patch@^3.1.1:
   resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.1.2.tgz#e6f745258f970186cc016f0212319d6794e8fa72"
   integrity sha512-Dhr5mVii8hIvjkp0Xdrun9B3GlXe3j+L4Ymv8J0h3Di996xoBi8qSDQ/sqSNKZd1NEqx55ZfcseG1MphW7MkHg==
 
-fast-json-patch@^3.1.4:
+fast-json-patch@^3.2.0:
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/fast-json-patch/-/fast-json-patch-3.2.0.tgz#b4106d0dc9c2eb94f247443741af9a5fba6219d6"
   integrity sha512-JQ78E0/weVAUtOee0I+slR2iSdCVy6X88YHHYe5iBQB/QBD61mjYa9DZ0JZexBPoBrf0saegEDmvb26me4FksQ==
@@ -3888,10 +3888,10 @@ proggy@^4.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-4.0.0.tgz#85fa89d7c81bc3fb77992a80f47bb1e17c610fa3"
   integrity sha512-MbA4R+WQT76ZBm/5JUpV9yqcJt92175+Y0Bodg3HgiXzrmKu7Ggq+bpn6y6wHH+gN9NcyKn3yg1+d47VaKwNAQ==
 
-projen@^0.105.41:
-  version "0.105.41"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.41.tgz#b552e1c9f1b8351d034d97937ee709dd9a924273"
-  integrity sha512-eN4Fc1h40y8nhTDSRR+Mi3A8wWGn0dI3nQ2KIqOxGc3Gvy5zcqj8PxGQNH4xW5ikmlts7XmRH6ElJwFMB76+BQ==
+projen@^0.105.42:
+  version "0.105.42"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.42.tgz#a302fdbb78a7f56a25f9922ab8060e2c4ce8cb0c"
+  integrity sha512-You/IFbTQqZladXYtsnmRBGwBDP36+2vZyiOzAq5iNUGHfktV8q0ZIrvv7Jk/44E1KpBslJWZuGp9uN/m+AKpQ==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
@@ -3901,7 +3901,7 @@ projen@^0.105.41:
     conventional-changelog-config-spec "^2.1.0"
     dax "^0.50.2"
     fast-glob "^3.3.3"
-    fast-json-patch "^3.1.4"
+    fast-json-patch "^3.2.0"
     ini "^2.0.0"
     parse-conflict-json "^4.0.0"
     properties-file "^5.0.8"
