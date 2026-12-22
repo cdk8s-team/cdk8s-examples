@@ -173,13 +173,13 @@
      "S3Bucket": {
       "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
      },
-     "S3Key": "5282dd8834f72989d02d8e1285759607802733a5bc576f84714b2e486d797fef.zip"
+     "S3Key": "34238c26f8c1a3fec291ed2e930618f19a10f31077dc050fddf518d3fd12104b.zip"
     },
     "Description": "/opt/awscli/aws"
    },
    "Metadata": {
     "aws:cdk:path": "kubernetes-end-to-end-aws/@aws-cdk--aws-eks.KubectlProvider/AwsCliLayer/Resource",
-    "aws:asset:path": "asset.5282dd8834f72989d02d8e1285759607802733a5bc576f84714b2e486d797fef.zip",
+    "aws:asset:path": "asset.34238c26f8c1a3fec291ed2e930618f19a10f31077dc050fddf518d3fd12104b.zip",
     "aws:asset:is-bundled": false,
     "aws:asset:property": "Content"
    }
