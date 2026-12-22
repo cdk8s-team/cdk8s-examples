@@ -41,12 +41,12 @@
   resolved "https://registry.yarnpkg.com/@balena/dockerignore/-/dockerignore-1.0.2.tgz#9ffe4726915251e8eb69f44ef3547e0da2c03e0d"
   integrity sha512-wMue2Sy4GAVTk6Ic4tJVcnfdau+gx2EnG7S+uAEe+TWJFqE4YoWN4/H8MSLj4eYJKxGg26lZwboEniNiNwZQ6Q==
 
-"@cdk8s/projen-common@^0.1.70":
-  version "0.1.70"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.70.tgz#15014ea141faf4a17fd7545ad08885de4d9f4fdb"
-  integrity sha512-x3Bh97n9ZcO/JxxgmXuZEzg7/TTUI0V/ZHpIX2SpWFfT3Vr5K51iYUoy5u6ACmg2pKLtTDjgCZlbnp6pA6PlOw==
+"@cdk8s/projen-common@^0.1.72":
+  version "0.1.72"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.72.tgz#4089c2dc9da7fe8882bf4d21886beaee5a115ce8"
+  integrity sha512-E7rcyc+9F5qnznqZGKAs4qHk1PDaC9hni/pjlT92ma10QCUwKrVKZ3LoDo11ttLpCBlyLgOm5qB2T+qwM9HNLQ==
   dependencies:
-    codemaker "^1.144.0"
+    codemaker "^1.145.0"
     deepmerge "^4.3.1"
 
 "@clack/core@1.4.3":
@@ -1537,10 +1537,10 @@ cmd-shim@^9.0.0:
   resolved "https://registry.yarnpkg.com/cmd-shim/-/cmd-shim-9.0.2.tgz#292685af98a05346c0499be150bbdb9e0478bf60"
   integrity sha512-xVHoI+wNrM4tDB9iC1idf/8D0tYnVimlBp/5zHW+x1sGjjRD69NvR9th3Z1JAYGN/BTW4he6aZFYV6kzy+k+jw==
 
-codemaker@^1.144.0:
-  version "1.144.0"
-  resolved "https://registry.yarnpkg.com/codemaker/-/codemaker-1.144.0.tgz#67d61a1a4c4aa39e12e6ab6ee602ce9fbbf7f5da"
-  integrity sha512-EKAH7WtHI3LcR75d+XeH0nNzYAMNIerAmWpZ3t6gVYttgJBSTu7pY/KECv9mhmxuHl63NYZnqLB3kWbRwfuwWQ==
+codemaker@^1.145.0:
+  version "1.145.0"
+  resolved "https://registry.yarnpkg.com/codemaker/-/codemaker-1.145.0.tgz#4a6f764dcc4df0c35e6c48a840a884b6a3ce0991"
+  integrity sha512-ROMVNKICkvNy4RxBaXZmmaku0SavmaEQTJISNtBTWiurLnwlWD6zaGePln9gLnyO9G0OAfY8UvoqE62zXelXpg==
   dependencies:
     camelcase "^6.3.0"
     decamelize "^5.0.1"
@@ -3888,10 +3888,10 @@ proggy@^4.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-4.0.0.tgz#85fa89d7c81bc3fb77992a80f47bb1e17c610fa3"
   integrity sha512-MbA4R+WQT76ZBm/5JUpV9yqcJt92175+Y0Bodg3HgiXzrmKu7Ggq+bpn6y6wHH+gN9NcyKn3yg1+d47VaKwNAQ==
 
-projen@^0.105.43:
-  version "0.105.43"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.43.tgz#f84aaebf40475d1979e8046d8b35bcb300e5c87f"
-  integrity sha512-fZvfwBayruQuQVDMKMZqLVtOxYL1CgGd+2bx6yY8L0gM/RVBtUHaJjzewUbphKc4kn0LAM6U0B04bSnuOuDuQg==
+projen@^0.105.44:
+  version "0.105.44"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.44.tgz#7b48254b03f808327bce25d601747176c8584b7b"
+  integrity sha512-ttK5mbABrq4j5IYPg6I+8lBGUS8fNdmpAw+/xQL2+Jf4XS3hhvXr45Y5xBSm3YZG/zyh8e9c4Lqo9crwKMsNIg==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
