@@ -3079,7 +3079,7 @@
                           "s3Bucket": {
                             "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
                           },
-                          "s3Key": "5282dd8834f72989d02d8e1285759607802733a5bc576f84714b2e486d797fef.zip"
+                          "s3Key": "34238c26f8c1a3fec291ed2e930618f19a10f31077dc050fddf518d3fd12104b.zip"
                         },
                         "description": "/opt/awscli/aws"
                       }
@@ -3462,7 +3462,7 @@
                           {
                             "Fn::Sub": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}"
                           },
-                          "/f0d4096d243ea79387197508a7dbe710680525eddf9f6baef559f4afd2542f8c.json"
+                          "/0d2006e55f74d9c803a2aeb2d7eaa22c6e5ddbe8d5a917b31382910acb20fac1.json"
                         ]
                       ]
                     },
