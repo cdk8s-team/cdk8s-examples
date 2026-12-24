@@ -27,7 +27,7 @@
     "@cdk8s/projen-common": "^0.1.73",
     "constructs": "^10.0.0",
     "lerna": "^10",
-    "projen": "^0.105.45"
+    "projen": "^0.105.46"
   },
   "engines": {
     "node": ">= 16.20.0"
