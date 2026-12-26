@@ -41,10 +41,10 @@
   resolved "https://registry.yarnpkg.com/@balena/dockerignore/-/dockerignore-1.0.2.tgz#9ffe4726915251e8eb69f44ef3547e0da2c03e0d"
   integrity sha512-wMue2Sy4GAVTk6Ic4tJVcnfdau+gx2EnG7S+uAEe+TWJFqE4YoWN4/H8MSLj4eYJKxGg26lZwboEniNiNwZQ6Q==
 
-"@cdk8s/projen-common@^0.1.74":
-  version "0.1.74"
-  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.74.tgz#09e5dd4ba3f08099df500cdb97aa0a18721f0fe7"
-  integrity sha512-U9qIMNaMc8W+N8YgPhocc/9DCnOjB+BdQiLAsBzqCd4swocBRpgBrvPqHvY2Axd2VkAeq8OH7nRBowtUwpqy0A==
+"@cdk8s/projen-common@^0.1.75":
+  version "0.1.75"
+  resolved "https://registry.yarnpkg.com/@cdk8s/projen-common/-/projen-common-0.1.75.tgz#aac34086a2834adb670684f1eb162e21eb0ce3ba"
+  integrity sha512-5dsXq0KNSDennYIn/hZORXILcEPI2jcmFdp76t8tPZ+8150AO6WFSxGAO+hlyVJTPAEE02IxJE5QxkcgtDQ8lA==
   dependencies:
     codemaker "^1.145.0"
     deepmerge "^4.3.1"
