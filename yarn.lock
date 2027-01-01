@@ -3869,10 +3869,10 @@ proggy@^4.0.0:
   resolved "https://registry.yarnpkg.com/proggy/-/proggy-4.0.0.tgz#85fa89d7c81bc3fb77992a80f47bb1e17c610fa3"
   integrity sha512-MbA4R+WQT76ZBm/5JUpV9yqcJt92175+Y0Bodg3HgiXzrmKu7Ggq+bpn6y6wHH+gN9NcyKn3yg1+d47VaKwNAQ==
 
-projen@^0.105.51:
-  version "0.105.51"
-  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.51.tgz#f4d3d9f2e7b68bf8abc10ad70e1a057bee44fd33"
-  integrity sha512-g3CQWBqwGP4AF2R1BTEnI/8ThNs/FUd1rXkj9sAmyi6AscCSiBRpSbcljkEjiiA+MaA+owmmyI9//Eko0RpQEQ==
+projen@^0.105.52:
+  version "0.105.52"
+  resolved "https://registry.yarnpkg.com/projen/-/projen-0.105.52.tgz#e5e59319577bec464876d2071d61c371e6b0f1ed"
+  integrity sha512-1sBQ5txlao0Ii7XtUEkJiJIXd/+Ji8ftR6I2lX0QhXZfL1udVYfXa8pSTh6Hj7RDH2KQaHoac7xBYjCQjAGkKA==
   dependencies:
     "@iarna/toml" "^2.2.5"
     case "^1.6.3"
