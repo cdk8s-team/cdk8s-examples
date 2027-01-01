@@ -216,7 +216,7 @@
   "CDKMetadata": {
    "Type": "AWS::CDK::Metadata",
    "Properties": {
-    "Analytics": "v2:deflate64:H4sIAAAAAAAA/02PQWsCMRCFf4v37GiVSnvUBS/tQbbgNcwmo4ybTSCTuMiy/12y2tLTew/m8c1bw8cnrBY4SGVsVzluYcRB9EidwFduySR3jOHGlqJy2LcWYTxkbxIHr+qz/++/8U7xRFE4+EnJRqMIJYFdESUb2GfTUdqjkGLsYWyCo1Kc9Rgcm3uJTzdNai7+JLywv7zo2hWIxkGMY9gNUjueuaohCTkaUiZLCr2OryzwN6Cgfq/qs6+Dt5zmZ32wBFdZ3tZbeHuH1eIqzFXMPnFP0Dz1AYw0n+ItAQAA"
+    "Analytics": "v2:deflate64:H4sIAAAAAAAA/02PQWsCMRCFf4v37FiVSnvUBS/tQbbgNcwmo4ybTSCTuMiy/12y2tLTew/m8c1bw8cnvC1wkMrYrnLcwoiD6JE6ga/ckknuGMONLUXlsG8twnjI3iQOXtVn/99/453iiaJw8JOSjUYRSgK7Iko2sM+mo7RHIcXYw9gER6U46zE4NvcSn26a1Fz8SXhhf3nRtSsQjYMYx7AbpHY8c1VDEnI0pEyWFHodX1ngb0BB/V7VZ18HbznNz/pgCa6yvK23sHqH1eIqzFXMPnFP0Dz1AUxQt/UtAQAA"
    },
    "Metadata": {
     "aws:cdk:path": "kubernetes-end-to-end/@aws-cdk--aws-eks.KubectlProvider/CDKMetadata/Default"
